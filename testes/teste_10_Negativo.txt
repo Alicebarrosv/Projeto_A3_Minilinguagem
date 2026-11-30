@@ -1,0 +1,3 @@
+INICIO
+LUZ luz_quintal LIGAR
+FIM
