@@ -36,7 +36,10 @@ de blocos internos contam para o bloco externo).
 
 [CÓDIGO](https://onecompiler.com/python/45ansuvem)
 
-[JFLAP](URL)
+[JFLAP-IDENTIFICADORES](IDENTIFICADORES.jpeg)
+
+
+[JFLAP-NUMEROS](NUMEROS.jpeg)
        
 
      
